@@ -9,12 +9,12 @@
         border: 2px solid black;
         width: 250px;
         margin: 10px auto;
-        padding: 10px;
+        padding: 5px;
         text-align: center;
     }
     #tot{
         border: 5px solid blue;
-        padding: 10px;
+        padding: 5px;
         margin: 10px auto;
         width: 250px;
         text-align: center;
@@ -26,13 +26,19 @@
 <div class="item">
     <h2>Dosa</h2>
     <p>Rs.60</p>
-    <button onclick="sixty()">Add Dosa</button>
+    <button onclick="additem(60)">Add Dosa</button>
 </div>
 
 <div class="item">
     <h2>Idly</h2>
     <p>Rs.30</p>
-    <button onclick="thirty()">Add Idly</button>
+    <button onclick="additem(30)">Add Idly</button>
+</div>
+
+<div class="item">
+    <h2>Poori</h2>
+    <p>Rs.40</p>
+    <button onclick="additem(40)">Add Poori</button>
 </div>
 
 <p id="tot">Total : RS.0</p>
@@ -42,12 +48,8 @@
 
 <script>
     let tot=0;
-    function sixty(){
-        tot+=60;
-        document.getElementById("tot").innerText="Total : Rs."+tot;
-    }
-    function thirty(){
-        tot+=30;
+    function additem(price){
+        tot+=price;
         document.getElementById("tot").innerText="Total : Rs."+tot;
     }
     function reset(){
