@@ -1,41 +1,57 @@
 <style>
     h1{
-        text-align: center;
+        color: aqua;
         font-size: 40px;
-    }
-    h2{
-        text-align: center;
-        font-size: 30px;
-        color: blueviolet;
-        background-color: black;
-    }
-    p{
         text-align: center;
     }
-    .buttons{
+    .item{
+        background: white;
+        border: 2px solid black;
+        width: 250px;
+        margin: 10px auto;
+        padding: 10px;
+        text-align: center;
+    }
+    #tot{
+        border: 5px solid blue;
+        padding: 10px;
+        margin: 10px auto;
+        width: 250px;
         text-align: center;
     }
 </style>
-<h1>Counter</h1>
-<h2 id="cnt">count</h2>
-<p>Click the buttons to increase, decrease or reseet the count</p>
-<div class="buttons">
-    <button onclick="increase()">Increase</button>
-    <button onclick="decrease()">Decrease</button>
-    <button onclick="reset()">Reset</button>
+
+<h1>Hotel Menu</h1>
+
+<div class="item">
+    <h2>Dosa</h2>
+    <p>Rs.60</p>
+    <button onclick="sixty()">Add Dosa</button>
 </div>
+
+<div class="item">
+    <h2>Idly</h2>
+    <p>Rs.30</p>
+    <button onclick="thirty()">Add Idly</button>
+</div>
+
+<p id="tot">Total : RS.0</p>
+<p style="text-align: center; ">
+    <button onclick="reset()">Reset</button>
+</p>
+
 <script>
-    let num=0;
-    function increase(){
-        num+=1;
-        document.getElementById("cnt").innerText=num;
+    let tot=0;
+    function sixty(){
+        tot+=60;
+        document.getElementById("tot").innerText="Total : Rs."+tot;
     }
-    function decrease(){
-        num-=1;
-        document.getElementById("cnt").innerText=num;
+    function thirty(){
+        tot+=30;
+        document.getElementById("tot").innerText="Total : Rs."+tot;
     }
     function reset(){
-        num=0;
-        document.getElementById("cnt").innerText=num;
+        tot=0;
+        document.getElementById("tot").innerText="Total : Rs."+tot;
     }
 </script>
