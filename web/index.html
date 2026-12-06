@@ -5,15 +5,23 @@
         font-size: 40px;
     }
     h4{
-        color: aqua;
+        color: brown;
         text-align: center;
         font-size: 30px;
     }
     p{
-        background: yellow;
+        color: blue;
         font-size: 20px;
     }
 </style>
 <h1>Helllo, My first Web</h1>
-<h4>Change done in refresh(F5)</h4>
+<h4 id="msg">See Me and tap the button</h4>
 <p>This is to inform you that i just now started learning web development to start my career as java fullstack</p>
+
+<button onclick="changeText()">Tap me</button>
+
+<script>
+    function changeText(){
+        document.getElementById("msg").innerText="Javascript worked!";
+    }
+</script>
