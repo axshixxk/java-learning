@@ -1,27 +1,40 @@
 <style>
     h1{
-        color:red;
-        text-align:center;
+        text-align: center;
         font-size: 40px;
     }
-    h4{
-        color: brown;
+    h2{
         text-align: center;
         font-size: 30px;
+        color: blueviolet;
+        background-color: black;
     }
     p{
-        color: blue;
-        font-size: 20px;
+        text-align: center;
+    }
+    .buttons{
+        text-align: center;
     }
 </style>
-<h1>Helllo, My first Web</h1>
-<h4 id="msg">See Me and tap the button</h4>
-<p>This is to inform you that i just now started learning web development to start my career as java fullstack</p>
-
-<button onclick="changeText()">Tap me</button>
-
+<h1>Counter</h1>
+<h2 id="cnt">count</h2>
+<p>Click the buttons to increase, decrease or reseet the count</p>
+<div class="buttons">
+    <button onclick="increase()">Increase</button>
+    <button onclick="decrease()">Decrease</button>
+    <button onclick="reset()">Reset</button>
+</div>
 <script>
-    function changeText(){
-        document.getElementById("msg").innerText="Javascript worked!";
+    let num=0;
+    function increase(){
+        num+=1;
+        document.getElementById("cnt").innerText=num;
+    }
+    function decrease(){
+        num-=1;
+        document.getElementById("cnt").innerText=num;
+    }
+    function reset(){
+        document.getElementById("cnt").innerText="0";
     }
 </script>
