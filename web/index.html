@@ -1,10 +1,15 @@
 <h1>User Info</h1>
-<p id="result">Loading</p>
+<ul id="result">Loading</ul>
 
 <script>
-  fetch("https://jsonplaceholder.typicode.com/users/2")
+  fetch("https://jsonplaceholder.typicode.com/users")
   .then(response=>response.json())
-  .then(user=>{
-    document.getElementById("result").innerText=user.name+" ("+user.email+") lives in "+user.address.street;
+  .then(users=>{
+    console.log(users);
+    for(let i=0;i<users.length;i++){
+      let item=document.createElement("li");
+      item.innerText=users[i].name+" - "+users[i].address.street;
+      document.getElementById("result").appendChild(item);
+    }
   });
 </script>
