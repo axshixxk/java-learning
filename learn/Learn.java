@@ -1,5 +1,4 @@
 import java.util.*;
-import java.util.stream.*;
 class Learn{
 	public static void main(String[] args){
 		List<Integer> nums=List.of(30,60,40,50);
